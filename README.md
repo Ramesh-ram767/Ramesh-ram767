@@ -90,7 +90,6 @@
   <i>"Learn. Build. Solve. Improve."</i>
 </p>
 
-```
 
 - 🎓 B.Tech Computer Science student specializing in AI & ML.
 - 💻 Interested in Full Stack Development and Software Engineering.
