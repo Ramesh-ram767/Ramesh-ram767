@@ -29,28 +29,67 @@
 
 ## ⚡ About Me
 
-```java
-public class Ramesh {
 
-    String name = "Ramesh Manikala";
-    String education = "B.Tech CSE (AI & ML)";
-    String university = "Mohan Babu University";
-    String graduation = "2028";
+## ⚡ About Me
 
-    String[] interests = {
-        "Software Development",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Data Structures & Algorithms",
-        "Problem Solving"
-    };
+<h2 align="center">👋 Hi, I'm Ramesh Manikala</h2>
 
-    String currentFocus = "Building and learning every day";
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Java+%7C+DSA+Problem+Solver;Always+Learning+Something+New" alt="Typing animation"/>
+</p>
 
-    void developerMindset() {
-        System.out.println("Learn. Build. Solve. Improve.");
-    }
-}
+<table>
+  <tr>
+    <td>👨‍💻</td>
+    <td><b>Name</b></td>
+    <td>Ramesh Manikala</td>
+  </tr>
+  <tr>
+    <td>🎓</td>
+    <td><b>Education</b></td>
+    <td>B.Tech CSE (AI & ML) – Mohan Babu University</td>
+  </tr>
+  <tr>
+    <td>📅</td>
+    <td><b>Graduation</b></td>
+    <td>2028</td>
+  </tr>
+  <tr>
+    <td>💻</td>
+    <td><b>Interests</b></td>
+    <td>Full Stack Development & Software Engineering</td>
+  </tr>
+  <tr>
+    <td>🤖</td>
+    <td><b>Exploring</b></td>
+    <td>Artificial Intelligence & Machine Learning</td>
+  </tr>
+  <tr>
+    <td>🧠</td>
+    <td><b>Problem Solving</b></td>
+    <td>200+ LeetCode Problems Solved</td>
+  </tr>
+  <tr>
+    <td>🌱</td>
+    <td><b>Currently Learning</b></td>
+    <td>Java, DSA, JavaScript & Backend Development</td>
+  </tr>
+  <tr>
+    <td>🚀</td>
+    <td><b>Building</b></td>
+    <td>Technology-driven solutions for real-world problems</td>
+  </tr>
+  <tr>
+    <td>🎯</td>
+    <td><b>Goal</b></td>
+    <td>Become a skilled Software Engineer</td>
+  </tr>
+</table>
+
+<p align="center">
+  <i>"Learn. Build. Solve. Improve."</i>
+</p>
+
 ```
 
 - 🎓 B.Tech Computer Science student specializing in AI & ML.
