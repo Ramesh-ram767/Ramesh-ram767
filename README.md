@@ -20,7 +20,7 @@
   <a href="https://leetcode.com/u/manikala-ramesh/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
-  <a href="https://ramesh-verse-224.netlify.app/">
+  <a href="https://ramesh767.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
