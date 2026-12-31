@@ -149,6 +149,12 @@ An AI-powered agricultural platform designed to support farmers with data-driven
 
 **Technologies:** Python, CatBoost, Machine Learning, Google Earth Engine, JavaScript.
 
+<p>
+  <a href="https://argripredict.pages.dev/">
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C7B7?style=for-the-badge" alt="Civic Resolve live demo"/>
+  </a>
+</p>
+
 ### 🏙️ 2. Civic Resolve AI – Intelligent Civic Issue Management
 
 An AI-powered platform that analyzes civic infrastructure issues and prioritizes complaints based on severity, impact and urgency.
